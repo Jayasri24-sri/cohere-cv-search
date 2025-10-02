@@ -1,0 +1,28 @@
+Maria Müller
+
+Professional Summary
+Versatile engineer with 4 years working across the entire technology stack. Experienced in both client and server-side development.
+
+Technical Skills
+• Next.js
+• Rust
+• MySQL
+• Webpack
+
+Professional Experience
+AppVentures (1 years)
+• Built scalable solutions using MySQL and Webpack
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Web application
+• Technologies: Rust, Webpack, MySQL
+• Successfully delivered to production

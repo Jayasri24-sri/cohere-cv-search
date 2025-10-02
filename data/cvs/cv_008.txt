@@ -1,0 +1,33 @@
+Sarah Petit
+
+Professional Summary
+Creative technologist with 4 years crafting responsive and accessible web interfaces. Strong focus on performance and user experience.
+
+Technical Skills
+• Svelte
+• Angular
+• HTML5
+• JavaScript
+• TypeScript
+• Webpack
+• Vite
+• Responsive design
+• Web accessibility
+
+Professional Experience
+CloudWorks (1 years)
+• Built scalable solutions using Responsive design and Angular
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+E-commerce website
+• Technologies: JavaScript, Web accessibility, TypeScript
+• Successfully delivered to production

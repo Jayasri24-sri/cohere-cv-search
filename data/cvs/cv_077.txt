@@ -1,0 +1,33 @@
+Hans Smith
+
+Resumen Profesional
+Tecnólogo creativo con 10 años creando interfaces web responsivas y accesibles. Fuerte enfoque en rendimiento.
+
+Habilidades Técnicas
+• Next.js
+• React
+• Less
+• JavaScript
+• HTML5
+• Material UI
+• Storybook
+• PWA
+• Performance optimization
+
+Experiencia Profesional
+PixelForge (7 años)
+• Built scalable solutions using Less and Performance optimization
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Content management system
+• Technologies: Next.js, Performance optimization, React
+• Successfully delivered to production

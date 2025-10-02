@@ -1,0 +1,28 @@
+Robert Petit
+
+Berufliche Zusammenfassung
+Vielseitiger Ingenieur mit 3 Jahren Arbeit am gesamten Technologie-Stack.
+
+Technische Fähigkeiten
+• Nuxt.js
+• Java
+• PostgreSQL
+• Storybook
+
+Berufserfahrung
+ByteLabs (1 Jahre)
+• Built scalable solutions using Nuxt.js and PostgreSQL
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+CloudWorks (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+SaaS platform
+• Technologies: Storybook, Nuxt.js, Java
+• Successfully delivered to production

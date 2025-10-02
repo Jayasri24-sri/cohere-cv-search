@@ -1,0 +1,31 @@
+David Martínez
+
+Professional Summary
+Analytical professional with 10 years extracting insights from complex datasets. Experienced in building ML models and data pipelines.
+
+Technical Skills
+• R
+• SQL
+• Pandas
+• NumPy
+• Airflow
+• ETL pipelines
+• Data visualization
+
+Professional Experience
+PixelForge (7 years)
+• Built scalable solutions using NumPy and R
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Analytics platform
+• Technologies: NumPy, SQL, ETL pipelines
+• Successfully delivered to production

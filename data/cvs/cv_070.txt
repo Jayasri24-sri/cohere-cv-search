@@ -1,0 +1,33 @@
+Thomas Durand
+
+Professional Summary
+Creative technologist with 10 years crafting responsive and accessible web interfaces. Strong focus on performance and user experience.
+
+Technical Skills
+• Nuxt.js
+• Next.js
+• TypeScript
+• JavaScript
+• Less
+• Vite
+• Webpack
+• Web accessibility
+• PWA
+
+Professional Experience
+InnoSoft (7 years)
+• Built scalable solutions using Web accessibility and Less
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+NexGen Solutions (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Content management system
+• Technologies: Next.js, Vite, PWA
+• Successfully delivered to production

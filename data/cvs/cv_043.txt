@@ -1,0 +1,34 @@
+Emma Brown
+
+Berufliche Zusammenfassung
+Erfahrener Fachmann mit 3 Jahren Entwicklung leistungsstarker Anwendungen für iOS und Android. Leidenschaftlich für intuitive Benutzererfahrungen.
+
+Technische Fähigkeiten
+• Android
+• Xamarin
+• Swift
+• Kotlin
+• Xcode
+• Android Studio
+• Firebase
+• ARKit
+• Push notifications
+• Java
+
+Berufserfahrung
+CloudWorks (1 Jahre)
+• Built scalable solutions using Android and Swift
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+Digital Innovations (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Social networking app
+• Technologies: Firebase, Kotlin, Swift
+• Successfully delivered to production

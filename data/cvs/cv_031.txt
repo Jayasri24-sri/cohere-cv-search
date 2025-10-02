@@ -1,0 +1,31 @@
+Isabel Smith
+
+Professional Summary
+Analytical professional with 5 years extracting insights from complex datasets. Experienced in building ML models and data pipelines.
+
+Technical Skills
+• Scala
+• Python
+• PyTorch
+• TensorFlow
+• Hadoop
+• Data visualization
+• Machine Learning
+
+Professional Experience
+CodeFactory (2 years)
+• Built scalable solutions using Scala and PyTorch
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+CloudWorks (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+ML prediction model
+• Technologies: Machine Learning, Hadoop, Scala
+• Successfully delivered to production

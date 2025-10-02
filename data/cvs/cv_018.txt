@@ -1,0 +1,33 @@
+Emma Williams
+
+Berufliche Zusammenfassung
+Kreativer Technologe mit 1 Jahren Erstellung responsiver und barrierefreier Web-Schnittstellen.
+
+Technische Fähigkeiten
+• React
+• Nuxt.js
+• CSS3
+• JavaScript
+• TypeScript
+• Storybook
+• Material UI
+• Performance optimization
+• PWA
+
+Berufserfahrung
+ByteLabs (1 Jahre)
+• Built scalable solutions using CSS3 and JavaScript
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (1 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+E-commerce website
+• Technologies: Performance optimization, JavaScript, Material UI
+• Successfully delivered to production

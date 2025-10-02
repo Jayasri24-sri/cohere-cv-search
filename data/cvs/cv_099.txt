@@ -1,0 +1,28 @@
+Carlos Johnson
+
+Professional Summary
+Versatile engineer with 3 years working across the entire technology stack. Experienced in both client and server-side development.
+
+Technical Skills
+• Angular
+• Python
+• DynamoDB
+• Material UI
+
+Professional Experience
+PixelForge (1 years)
+• Built scalable solutions using Python and Material UI
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+Digital Innovations (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Web application
+• Technologies: DynamoDB, Python, Material UI
+• Successfully delivered to production

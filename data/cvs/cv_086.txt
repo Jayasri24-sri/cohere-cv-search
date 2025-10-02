@@ -1,0 +1,28 @@
+Carlos Martínez
+
+Berufliche Zusammenfassung
+Vielseitiger Ingenieur mit 6 Jahren Arbeit am gesamten Technologie-Stack.
+
+Technische Fähigkeiten
+• Svelte
+• Node.js
+• MySQL
+• Jest
+
+Berufserfahrung
+CloudWorks (3 Jahre)
+• Built scalable solutions using MySQL and Jest
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+SaaS platform
+• Technologies: Jest, MySQL, Node.js
+• Successfully delivered to production

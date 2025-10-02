@@ -1,0 +1,33 @@
+Sophie Fischer
+
+Résumé Professionnel
+Technologue créatif avec 9 ans de création d'interfaces web réactives et accessibles.
+
+Compétences Techniques
+• React
+• Next.js
+• Less
+• Sass
+• TypeScript
+• Tailwind CSS
+• Vite
+• Responsive design
+• Web accessibility
+
+Expérience Professionnelle
+DataFlow (6 ans)
+• Built scalable solutions using Tailwind CSS and TypeScript
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Content management system
+• Technologies: Responsive design, Web accessibility, React
+• Successfully delivered to production

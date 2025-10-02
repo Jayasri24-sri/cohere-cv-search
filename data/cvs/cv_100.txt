@@ -1,0 +1,31 @@
+Thomas Petit
+
+Résumé Professionnel
+Spécialiste infrastructure avec 10 ans d'automatisation des pipelines de déploiement.
+
+Compétences Techniques
+• Jenkins
+• GitLab CI
+• Grafana
+• Azure
+• DigitalOcean
+• Container orchestration
+• Infrastructure as Code
+
+Expérience Professionnelle
+DataFlow (7 ans)
+• Built scalable solutions using GitLab CI and Azure
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Monitoring system
+• Technologies: Infrastructure as Code, Container orchestration, DigitalOcean
+• Successfully delivered to production

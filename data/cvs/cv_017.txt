@@ -1,0 +1,31 @@
+Julia Brown
+
+Resumen Profesional
+Especialista en infraestructura con 1 años automatizando pipelines de despliegue.
+
+Habilidades Técnicas
+• GitLab CI
+• Grafana
+• CircleCI
+• AWS
+• DigitalOcean
+• CI/CD
+• Cloud architecture
+
+Experiencia Profesional
+CodeFactory (1 años)
+• Built scalable solutions using CircleCI and Grafana
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (1 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Monitoring system
+• Technologies: AWS, CircleCI, Grafana
+• Successfully delivered to production

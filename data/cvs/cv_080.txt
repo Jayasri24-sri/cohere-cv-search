@@ -1,0 +1,34 @@
+Robert Brown
+
+Resumen Profesional
+Profesional experimentado con 4 años desarrollando aplicaciones de alto rendimiento para plataformas iOS y Android. Apasionado por crear experiencias de usuario intuitivas.
+
+Habilidades Técnicas
+• Flutter
+• iOS
+• Kotlin
+• Java
+• TestFlight
+• Firebase
+• CocoaPods
+• Mobile UI/UX
+• App Store deployment
+• Node.js
+
+Experiencia Profesional
+PixelForge (1 años)
+• Built scalable solutions using Node.js and iOS
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Health tracking app
+• Technologies: TestFlight, CocoaPods, App Store deployment
+• Successfully delivered to production

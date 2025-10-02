@@ -1,0 +1,31 @@
+Hans Smith
+
+Berufliche Zusammenfassung
+Infrastruktur-Spezialist mit 3 Jahren Automatisierung von Deployment-Pipelines.
+
+Technische Fähigkeiten
+• CircleCI
+• Grafana
+• Terraform
+• AWS
+• Azure
+• Container orchestration
+• Monitoring
+
+Berufserfahrung
+CodeFactory (1 Jahre)
+• Built scalable solutions using Terraform and AWS
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Infrastructure automation
+• Technologies: Grafana, AWS, CircleCI
+• Successfully delivered to production

@@ -1,0 +1,31 @@
+John López
+
+Résumé Professionnel
+Professionnel analytique avec 6 ans d'extraction d'insights à partir de données complexes.
+
+Compétences Techniques
+• Python
+• R
+• PyTorch
+• Airflow
+• TensorFlow
+• Big Data
+• ETL pipelines
+
+Expérience Professionnelle
+NexGen Solutions (3 ans)
+• Built scalable solutions using R and Big Data
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+TechCorp (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Analytics platform
+• Technologies: Airflow, ETL pipelines, PyTorch
+• Successfully delivered to production

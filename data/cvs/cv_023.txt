@@ -1,0 +1,33 @@
+Carlos Petit
+
+Berufliche Zusammenfassung
+Kreativer Technologe mit 3 Jahren Erstellung responsiver und barrierefreier Web-Schnittstellen.
+
+Technische Fähigkeiten
+• Nuxt.js
+• Vue.js
+• TypeScript
+• Sass
+• HTML5
+• Tailwind CSS
+• Jest
+• Performance optimization
+• Web accessibility
+
+Berufserfahrung
+CloudWorks (1 Jahre)
+• Built scalable solutions using Tailwind CSS and Performance optimization
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+AppVentures (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+E-commerce website
+• Technologies: Web accessibility, Nuxt.js, Vue.js
+• Successfully delivered to production

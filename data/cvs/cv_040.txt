@@ -1,0 +1,31 @@
+Robert Bernard
+
+Berufliche Zusammenfassung
+Infrastruktur-Spezialist mit 6 Jahren Automatisierung von Deployment-Pipelines.
+
+Technische Fähigkeiten
+• Prometheus
+• CircleCI
+• Grafana
+• Azure
+• Heroku
+• Container orchestration
+• Monitoring
+
+Berufserfahrung
+AppVentures (3 Jahre)
+• Built scalable solutions using Monitoring and CircleCI
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Monitoring system
+• Technologies: Prometheus, CircleCI, Monitoring
+• Successfully delivered to production

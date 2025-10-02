@@ -1,0 +1,32 @@
+Sophie Brown
+
+Résumé Professionnel
+Ingénieur qualifié avec 9 ans de conception de solutions serveur robustes. Expert en APIs évolutives.
+
+Compétences Techniques
+• PHP
+• C#
+• .NET Core
+• Spring Boot
+• Cassandra
+• MongoDB
+• GraphQL
+• Message Queues
+
+Expérience Professionnelle
+CloudWorks (6 ans)
+• Built scalable solutions using Message Queues and PHP
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+REST API service
+• Technologies: PHP, Cassandra, C#
+• Successfully delivered to production

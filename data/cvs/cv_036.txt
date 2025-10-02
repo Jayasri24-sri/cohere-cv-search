@@ -1,0 +1,31 @@
+Sarah Johnson
+
+Resumen Profesional
+Especialista en infraestructura con 5 años automatizando pipelines de despliegue.
+
+Habilidades Técnicas
+• Grafana
+• Prometheus
+• GitLab CI
+• DigitalOcean
+• Heroku
+• CI/CD
+• Infrastructure as Code
+
+Experiencia Profesional
+NexGen Solutions (2 años)
+• Built scalable solutions using Heroku and Grafana
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+ByteLabs (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+CI/CD pipeline
+• Technologies: CI/CD, GitLab CI, Heroku
+• Successfully delivered to production

@@ -1,0 +1,33 @@
+Robert Petit
+
+Professional Summary
+Creative technologist with 6 years crafting responsive and accessible web interfaces. Strong focus on performance and user experience.
+
+Technical Skills
+• React
+• Vue.js
+• Less
+• Sass
+• CSS3
+• Webpack
+• Vite
+• PWA
+• Performance optimization
+
+Professional Experience
+DataFlow (3 years)
+• Built scalable solutions using Webpack and Performance optimization
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Content management system
+• Technologies: Vite, Webpack, React
+• Successfully delivered to production

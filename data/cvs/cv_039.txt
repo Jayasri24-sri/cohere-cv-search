@@ -1,0 +1,33 @@
+Lisa Dubois
+
+Berufliche Zusammenfassung
+Kreativer Technologe mit 3 Jahren Erstellung responsiver und barrierefreier Web-Schnittstellen.
+
+Technische Fähigkeiten
+• Vue.js
+• Next.js
+• HTML5
+• JavaScript
+• TypeScript
+• Webpack
+• Material UI
+• Performance optimization
+• Responsive design
+
+Berufserfahrung
+NexGen Solutions (1 Jahre)
+• Built scalable solutions using Next.js and Webpack
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Content management system
+• Technologies: Vue.js, Responsive design, Next.js
+• Successfully delivered to production

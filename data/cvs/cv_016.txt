@@ -1,0 +1,28 @@
+Robert Dubois
+
+Resumen Profesional
+Ingeniero versátil con 2 años trabajando en todo el stack tecnológico.
+
+Habilidades Técnicas
+• Vue.js
+• PHP
+• MySQL
+• Material UI
+
+Experiencia Profesional
+ByteLabs (1 años)
+• Built scalable solutions using PHP and MySQL
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+TechCorp (2 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Collaboration tool
+• Technologies: Material UI, MySQL, PHP
+• Successfully delivered to production

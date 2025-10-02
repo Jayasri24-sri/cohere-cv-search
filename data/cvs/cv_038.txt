@@ -1,0 +1,28 @@
+Julia Schmidt
+
+Résumé Professionnel
+Ingénieur polyvalent avec 10 ans de travail sur toute la pile technologique.
+
+Compétences Techniques
+• Remix
+• Go
+• MongoDB
+• Storybook
+
+Expérience Professionnelle
+DataFlow (7 ans)
+• Built scalable solutions using Remix and Storybook
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+SaaS platform
+• Technologies: Go, Remix, Storybook
+• Successfully delivered to production

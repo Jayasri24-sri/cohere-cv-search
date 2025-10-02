@@ -1,0 +1,33 @@
+Anna Müller
+
+Résumé Professionnel
+Technologue créatif avec 1 ans de création d'interfaces web réactives et accessibles.
+
+Compétences Techniques
+• React
+• Svelte
+• TypeScript
+• JavaScript
+• Less
+• Cypress
+• Jest
+• PWA
+• Performance optimization
+
+Expérience Professionnelle
+CodeFactory (1 ans)
+• Built scalable solutions using JavaScript and Svelte
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+TechCorp (1 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Content management system
+• Technologies: React, Svelte, TypeScript
+• Successfully delivered to production

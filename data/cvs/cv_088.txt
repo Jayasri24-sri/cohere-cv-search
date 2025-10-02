@@ -1,0 +1,32 @@
+Maria González
+
+Résumé Professionnel
+Ingénieur qualifié avec 5 ans de conception de solutions serveur robustes. Expert en APIs évolutives.
+
+Compétences Techniques
+• Go
+• Python
+• FastAPI
+• Express
+• MongoDB
+• DynamoDB
+• Docker
+• REST APIs
+
+Expérience Professionnelle
+Digital Innovations (2 ans)
+• Built scalable solutions using DynamoDB and REST APIs
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+TechCorp (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Microservices platform
+• Technologies: DynamoDB, Express, REST APIs
+• Successfully delivered to production

@@ -1,0 +1,31 @@
+John Brown
+
+Professional Summary
+Infrastructure specialist with 10 years automating deployment pipelines and managing cloud infrastructure. Passionate about reliability and efficiency.
+
+Technical Skills
+• CircleCI
+• Prometheus
+• GitHub Actions
+• GCP
+• AWS
+• Cloud architecture
+• Container orchestration
+
+Professional Experience
+CloudWorks (7 years)
+• Built scalable solutions using Container orchestration and CircleCI
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Monitoring system
+• Technologies: Cloud architecture, GitHub Actions, Prometheus
+• Successfully delivered to production

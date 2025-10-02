@@ -1,0 +1,32 @@
+Maria Durand
+
+Résumé Professionnel
+Ingénieur qualifié avec 2 ans de conception de solutions serveur robustes. Expert en APIs évolutives.
+
+Compétences Techniques
+• PHP
+• C#
+• FastAPI
+• Rails
+• MySQL
+• Cassandra
+• gRPC
+• Docker
+
+Expérience Professionnelle
+NexGen Solutions (1 ans)
+• Built scalable solutions using Cassandra and MySQL
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (2 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Microservices platform
+• Technologies: Rails, Docker, Cassandra
+• Successfully delivered to production

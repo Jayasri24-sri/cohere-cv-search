@@ -1,0 +1,32 @@
+Elena Fischer
+
+Professional Summary
+Skilled engineer with 2 years designing and implementing robust server-side solutions. Expert in building scalable APIs and distributed systems.
+
+Technical Skills
+• C#
+• Ruby
+• .NET Core
+• FastAPI
+• PostgreSQL
+• MySQL
+• Docker
+• Kubernetes
+
+Professional Experience
+InnoSoft (1 years)
+• Built scalable solutions using Kubernetes and PostgreSQL
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+Digital Innovations (2 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Microservices platform
+• Technologies: C#, Docker, .NET Core
+• Successfully delivered to production

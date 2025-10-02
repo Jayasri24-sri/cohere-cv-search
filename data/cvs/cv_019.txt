@@ -1,0 +1,33 @@
+Thomas Bernard
+
+Professional Summary
+Creative technologist with 3 years crafting responsive and accessible web interfaces. Strong focus on performance and user experience.
+
+Technical Skills
+• Angular
+• Svelte
+• HTML5
+• Less
+• JavaScript
+• Material UI
+• Tailwind CSS
+• Responsive design
+• Web accessibility
+
+Professional Experience
+CloudWorks (1 years)
+• Built scalable solutions using Tailwind CSS and Responsive design
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Dashboard application
+• Technologies: HTML5, Less, Svelte
+• Successfully delivered to production

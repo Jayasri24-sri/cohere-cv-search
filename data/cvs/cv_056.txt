@@ -1,0 +1,28 @@
+Laura Weber
+
+Professional Summary
+Versatile engineer with 6 years working across the entire technology stack. Experienced in both client and server-side development.
+
+Technical Skills
+• Remix
+• Node.js
+• MySQL
+• Jest
+
+Professional Experience
+TechCorp (3 years)
+• Built scalable solutions using MySQL and Jest
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+ByteLabs (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Collaboration tool
+• Technologies: Remix, MySQL, Node.js
+• Successfully delivered to production

@@ -1,0 +1,31 @@
+Sarah García
+
+Resumen Profesional
+Profesional analítico con 7 años extrayendo información de conjuntos de datos complejos.
+
+Habilidades Técnicas
+• Python
+• R
+• Pandas
+• PyTorch
+• Hadoop
+• Big Data
+• Statistical analysis
+
+Experiencia Profesional
+AppVentures (4 años)
+• Built scalable solutions using PyTorch and Big Data
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+CodeFactory (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Data visualization dashboard
+• Technologies: Pandas, R, Hadoop
+• Successfully delivered to production

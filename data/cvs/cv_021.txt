@@ -1,0 +1,31 @@
+Maria Johnson
+
+Professional Summary
+Infrastructure specialist with 8 years automating deployment pipelines and managing cloud infrastructure. Passionate about reliability and efficiency.
+
+Technical Skills
+• Terraform
+• CircleCI
+• Ansible
+• GCP
+• DigitalOcean
+• CI/CD
+• Infrastructure as Code
+
+Professional Experience
+Digital Innovations (5 years)
+• Built scalable solutions using Ansible and CI/CD
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+NexGen Solutions (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+CI/CD pipeline
+• Technologies: Terraform, CircleCI, DigitalOcean
+• Successfully delivered to production

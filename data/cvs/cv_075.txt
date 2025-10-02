@@ -1,0 +1,34 @@
+Julia González
+
+Résumé Professionnel
+Professionnel expérimenté avec 7 ans de développement d'applications haute performance pour iOS et Android. Passionné par la création d'expériences utilisateur intuitives.
+
+Compétences Techniques
+• Ionic
+• Jetpack Compose
+• Swift
+• Dart
+• Firebase
+• CocoaPods
+• TestFlight
+• Core Data
+• ARKit
+• Python
+
+Expérience Professionnelle
+AppVentures (4 ans)
+• Built scalable solutions using Dart and CocoaPods
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+Digital Innovations (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Social networking app
+• Technologies: ARKit, Swift, Python
+• Successfully delivered to production

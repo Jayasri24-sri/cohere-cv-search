@@ -1,0 +1,31 @@
+Isabel Dubois
+
+Berufliche Zusammenfassung
+Analytischer Fachmann mit 6 Jahren Extraktion von Erkenntnissen aus komplexen Datensätzen.
+
+Technische Fähigkeiten
+• Python
+• R
+• Airflow
+• Pandas
+• NumPy
+• Statistical analysis
+• Big Data
+
+Berufserfahrung
+CloudWorks (3 Jahre)
+• Built scalable solutions using R and Statistical analysis
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Analytics platform
+• Technologies: Big Data, Pandas, NumPy
+• Successfully delivered to production

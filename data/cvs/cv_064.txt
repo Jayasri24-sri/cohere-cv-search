@@ -1,0 +1,34 @@
+Alex Dubois
+
+Berufliche Zusammenfassung
+Erfahrener Fachmann mit 9 Jahren Entwicklung leistungsstarker Anwendungen für iOS und Android. Leidenschaftlich für intuitive Benutzererfahrungen.
+
+Technische Fähigkeiten
+• iOS
+• Ionic
+• Objective-C
+• Kotlin
+• Xcode
+• CocoaPods
+• Firebase
+• App Store deployment
+• Room Database
+• C#
+
+Berufserfahrung
+CodeFactory (6 Jahre)
+• Built scalable solutions using Room Database and iOS
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Health tracking app
+• Technologies: Room Database, Objective-C, Ionic
+• Successfully delivered to production

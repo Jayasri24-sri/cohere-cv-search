@@ -1,0 +1,28 @@
+Lisa Williams
+
+Professional Summary
+Versatile engineer with 2 years working across the entire technology stack. Experienced in both client and server-side development.
+
+Technical Skills
+• Angular
+• Java
+• Redis
+• Webpack
+
+Professional Experience
+CodeFactory (1 years)
+• Built scalable solutions using Redis and Angular
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (2 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Collaboration tool
+• Technologies: Java, Angular, Redis
+• Successfully delivered to production

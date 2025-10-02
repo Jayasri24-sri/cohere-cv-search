@@ -1,0 +1,31 @@
+Anna Petit
+
+Professional Summary
+Infrastructure specialist with 2 years automating deployment pipelines and managing cloud infrastructure. Passionate about reliability and efficiency.
+
+Technical Skills
+• Terraform
+• Ansible
+• CircleCI
+• Azure
+• AWS
+• CI/CD
+• Infrastructure as Code
+
+Professional Experience
+TechCorp (1 years)
+• Built scalable solutions using AWS and CircleCI
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+Digital Innovations (2 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+CI/CD pipeline
+• Technologies: Terraform, Ansible, Azure
+• Successfully delivered to production

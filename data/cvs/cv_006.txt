@@ -1,0 +1,31 @@
+Robert Dubois
+
+Resumen Profesional
+Especialista en infraestructura con 9 años automatizando pipelines de despliegue.
+
+Habilidades Técnicas
+• Jenkins
+• CircleCI
+• Terraform
+• Azure
+• AWS
+• Cloud architecture
+• Monitoring
+
+Experiencia Profesional
+CloudWorks (6 años)
+• Built scalable solutions using Terraform and Monitoring
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+InnoSoft (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Infrastructure automation
+• Technologies: Cloud architecture, Azure, Jenkins
+• Successfully delivered to production

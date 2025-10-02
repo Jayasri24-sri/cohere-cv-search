@@ -1,0 +1,32 @@
+Sarah Schmidt
+
+Berufliche Zusammenfassung
+Qualifizierter Ingenieur mit 8 Jahren Gestaltung robuster serverseitiger Lösungen. Experte für skalierbare APIs.
+
+Technische Fähigkeiten
+• Go
+• PHP
+• Actix
+• Spring Boot
+• DynamoDB
+• PostgreSQL
+• GraphQL
+• Message Queues
+
+Berufserfahrung
+PixelForge (5 Jahre)
+• Built scalable solutions using DynamoDB and GraphQL
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+TechCorp (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Real-time data processor
+• Technologies: Go, Actix, Message Queues
+• Successfully delivered to production

@@ -1,0 +1,31 @@
+Alex Martínez
+
+Resumen Profesional
+Profesional analítico con 6 años extrayendo información de conjuntos de datos complejos.
+
+Habilidades Técnicas
+• R
+• Scala
+• Hadoop
+• Spark
+• PyTorch
+• Machine Learning
+• Statistical analysis
+
+Experiencia Profesional
+InnoSoft (3 años)
+• Built scalable solutions using Spark and PyTorch
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+AppVentures (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+ML prediction model
+• Technologies: R, Spark, PyTorch
+• Successfully delivered to production

@@ -1,0 +1,34 @@
+Robert Dubois
+
+Berufliche Zusammenfassung
+Erfahrener Fachmann mit 5 Jahren Entwicklung leistungsstarker Anwendungen für iOS und Android. Leidenschaftlich für intuitive Benutzererfahrungen.
+
+Technische Fähigkeiten
+• Ionic
+• React Native
+• Dart
+• Swift
+• CocoaPods
+• Firebase
+• Android Studio
+• Mobile UI/UX
+• ARKit
+• Node.js
+
+Berufserfahrung
+ByteLabs (2 Jahre)
+• Built scalable solutions using React Native and CocoaPods
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+CodeFactory (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Social networking app
+• Technologies: Swift, Firebase, Mobile UI/UX
+• Successfully delivered to production

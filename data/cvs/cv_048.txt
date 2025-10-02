@@ -1,0 +1,33 @@
+Julia Weber
+
+Resumen Profesional
+Tecnólogo creativo con 8 años creando interfaces web responsivas y accesibles. Fuerte enfoque en rendimiento.
+
+Habilidades Técnicas
+• Next.js
+• React
+• Less
+• TypeScript
+• JavaScript
+• Material UI
+• Storybook
+• Performance optimization
+• Web accessibility
+
+Experiencia Profesional
+AppVentures (5 años)
+• Built scalable solutions using TypeScript and Storybook
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+ByteLabs (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+E-commerce website
+• Technologies: Material UI, Less, JavaScript
+• Successfully delivered to production

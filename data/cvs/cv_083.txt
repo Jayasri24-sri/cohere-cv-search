@@ -1,0 +1,28 @@
+John Müller
+
+Professional Summary
+Versatile engineer with 10 years working across the entire technology stack. Experienced in both client and server-side development.
+
+Technical Skills
+• Svelte
+• Node.js
+• PostgreSQL
+• Material UI
+
+Professional Experience
+Digital Innovations (7 years)
+• Built scalable solutions using Material UI and Svelte
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Collaboration tool
+• Technologies: Material UI, Svelte, Node.js
+• Successfully delivered to production

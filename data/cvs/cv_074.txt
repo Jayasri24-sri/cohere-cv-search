@@ -1,0 +1,28 @@
+Emma Petit
+
+Résumé Professionnel
+Ingénieur polyvalent avec 5 ans de travail sur toute la pile technologique.
+
+Compétences Techniques
+• Svelte
+• Rust
+• Redis
+• Jest
+
+Expérience Professionnelle
+PixelForge (2 ans)
+• Built scalable solutions using Rust and Svelte
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Collaboration tool
+• Technologies: Redis, Svelte, Rust
+• Successfully delivered to production

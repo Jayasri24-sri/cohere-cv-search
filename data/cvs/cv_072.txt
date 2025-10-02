@@ -1,0 +1,28 @@
+Emma Durand
+
+Berufliche Zusammenfassung
+Vielseitiger Ingenieur mit 6 Jahren Arbeit am gesamten Technologie-Stack.
+
+Technische Fähigkeiten
+• Nuxt.js
+• Go
+• Redis
+• Webpack
+
+Berufserfahrung
+DataFlow (3 Jahre)
+• Built scalable solutions using Redis and Nuxt.js
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+Digital Innovations (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Web application
+• Technologies: Webpack, Redis, Go
+• Successfully delivered to production

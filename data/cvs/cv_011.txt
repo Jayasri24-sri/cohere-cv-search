@@ -1,0 +1,31 @@
+David Petit
+
+Professional Summary
+Infrastructure specialist with 3 years automating deployment pipelines and managing cloud infrastructure. Passionate about reliability and efficiency.
+
+Technical Skills
+• Jenkins
+• GitHub Actions
+• Ansible
+• AWS
+• Heroku
+• Monitoring
+• Infrastructure as Code
+
+Professional Experience
+DataFlow (1 years)
+• Built scalable solutions using Monitoring and AWS
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+ByteLabs (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+Infrastructure automation
+• Technologies: Ansible, Infrastructure as Code, AWS
+• Successfully delivered to production

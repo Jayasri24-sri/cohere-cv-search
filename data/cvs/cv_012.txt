@@ -1,0 +1,28 @@
+Sophie Bernard
+
+Professional Summary
+Versatile engineer with 9 years working across the entire technology stack. Experienced in both client and server-side development.
+
+Technical Skills
+• Svelte
+• Go
+• DynamoDB
+• Material UI
+
+Professional Experience
+PixelForge (6 years)
+• Built scalable solutions using Material UI and Svelte
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+TechCorp (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+SaaS platform
+• Technologies: Material UI, Go, DynamoDB
+• Successfully delivered to production

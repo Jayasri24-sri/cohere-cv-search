@@ -1,0 +1,32 @@
+John Johnson
+
+Resumen Profesional
+Ingeniero capacitado con 4 años diseñando soluciones robustas del lado del servidor. Experto en construir APIs escalables.
+
+Habilidades Técnicas
+• Ruby
+• Node.js
+• .NET Core
+• Express
+• MongoDB
+• MySQL
+• Docker
+• Kubernetes
+
+Experiencia Profesional
+DataFlow (1 años)
+• Built scalable solutions using Ruby and Kubernetes
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+AppVentures (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Real-time data processor
+• Technologies: Kubernetes, Node.js, Ruby
+• Successfully delivered to production

@@ -1,0 +1,28 @@
+Sarah Durand
+
+Résumé Professionnel
+Ingénieur polyvalent avec 9 ans de travail sur toute la pile technologique.
+
+Compétences Techniques
+• Next.js
+• Go
+• MySQL
+• Webpack
+
+Expérience Professionnelle
+AppVentures (6 ans)
+• Built scalable solutions using MySQL and Go
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Web application
+• Technologies: Webpack, Next.js, Go
+• Successfully delivered to production

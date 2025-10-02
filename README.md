@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CV Semantic Search
 
-## Getting Started
+A semantic search system that finds "mobile developers" even when CVs only mention iOS, Android, Swift, Kotlin - powered by **Cohere embeddings** (FREE tier!)
 
-First, run the development server:
+## 🎯 The Challenge
+
+How do you find "mobile developers" when CVs never explicitly say "mobile developer" but only list:
+- iOS, Android, Swift, Kotlin, Flutter
+- Xcode, Android Studio, Firebase
+- Mobile UI/UX, App Store deployment
+
+**Answer**: Semantic embeddings from Cohere that understand iOS/Android = mobile development!
+
+## ✨ Features
+
+- 🔍 **Semantic Search**: Finds candidates by understanding skill relationships
+- 🌍 **Multilingual**: Works with CVs in English, Spanish, French, German
+- 📊 **100 Real CVs**: Diverse dataset across 6 tech categories
+- 🤖 **Cohere Embeddings**: High-quality embed-english-v3.0 model (1024 dimensions)
+- 💰 **FREE**: 1000 API calls/month on Cohere's free tier
+- ⚡ **Fast**: Vector similarity search with cosine similarity
+- 🎨 **Beautiful UI**: Next.js web interface with real-time search
+
+## 🚀 Quick Start
+
+### 1. Setup Cohere API Key (FREE!)
+
+Get your FREE API key from [Cohere Dashboard](https://dashboard.cohere.com/api-keys)
+
+Update `.env.local`:
+```bash
+COHERE_API_KEY=your-cohere-api-key-here
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Generate Embeddings
+
+```bash
+npx tsx scripts/generateEmbeddings.ts
+```
+
+This will generate embeddings for all 100 CVs using Cohere's FREE API.
+
+### 4. Start the Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 and start searching!
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧪 Test It
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Web UI
+```bash
+npm run dev
+# Open http://localhost:3000
+# Try: "mobile developer", "backend engineer", "data scientist"
+```
 
-## Learn More
+### Command Line
+```bash
+npx tsx scripts/testSearch.ts
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🤖 How It Works
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **Cohere API**: Use `embed-english-v3.0` model to generate 1024-dimensional embeddings
+2. **Vector Storage**: Store embeddings in JSON file (no database needed)
+3. **Search**: Calculate cosine similarity between query embedding and CV embeddings
+4. **Magic**: "mobile developer" matches CVs with iOS/Android/Swift because Cohere understands semantic relationships!
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Key Files
 
-## Deploy on Vercel
+```
+data/cvs/                    # 100 generated CVs in 4 languages
+data/embeddings/             # Cohere embeddings for each CV
+lib/embeddings.ts            # Cohere embedding service
+lib/search.ts                # Vector search with cosine similarity
+scripts/generateEmbeddings.ts # Generate embeddings for all CVs
+scripts/testSearch.ts        # Automated tests
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 💰 Cost
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Using Cohere's `embed-english-v3.0`:
+- **Price**: FREE for 1000 API calls/month
+- **For 100 CVs**: FREE!
+- **Per search**: FREE (only embedding generation costs)
+- **Perfect for**: Learning, prototypes, small projects
+
+## 🎓 What This Demonstrates
+
+- ✅ Semantic search with state-of-the-art embeddings
+- ✅ Understanding skill relationships (iOS = mobile)
+- ✅ High-quality vector representations
+- ✅ Real-world application: talent search, resume screening
+- ✅ FREE tier makes it accessible for everyone!
+
+## 📝 Regenerate Data (Optional)
+
+```bash
+# Generate new CVs
+npx tsx scripts/generateCVs.ts
+
+# Generate embeddings (requires COHERE_API_KEY)
+npx tsx scripts/generateEmbeddings.ts
+```
+
+## 🔧 Tech Stack
+
+- **Framework**: Next.js 15
+- **Language**: TypeScript
+- **Embeddings**: Cohere embed-english-v3.0 (FREE tier)
+- **Styling**: Tailwind CSS
+- **Storage**: File-based JSON
+
+---
+
+**Try it now**: Search for "mobile developer" and watch Cohere's semantic understanding in action! 🚀

@@ -1,0 +1,31 @@
+Anna Schmidt
+
+Berufliche Zusammenfassung
+Infrastruktur-Spezialist mit 2 Jahren Automatisierung von Deployment-Pipelines.
+
+Technische Fähigkeiten
+• CircleCI
+• GitHub Actions
+• Prometheus
+• DigitalOcean
+• AWS
+• Infrastructure as Code
+• Cloud architecture
+
+Berufserfahrung
+InnoSoft (1 Jahre)
+• Built scalable solutions using GitHub Actions and Prometheus
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+PixelForge (2 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+CI/CD pipeline
+• Technologies: Prometheus, GitHub Actions, AWS
+• Successfully delivered to production

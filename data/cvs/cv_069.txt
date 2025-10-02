@@ -1,0 +1,31 @@
+Hans Müller
+
+Resumen Profesional
+Especialista en infraestructura con 3 años automatizando pipelines de despliegue.
+
+Habilidades Técnicas
+• GitHub Actions
+• Grafana
+• GitLab CI
+• DigitalOcean
+• AWS
+• Cloud architecture
+• CI/CD
+
+Experiencia Profesional
+Digital Innovations (1 años)
+• Built scalable solutions using Cloud architecture and GitLab CI
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Infrastructure automation
+• Technologies: AWS, Cloud architecture, DigitalOcean
+• Successfully delivered to production

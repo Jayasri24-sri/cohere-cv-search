@@ -1,0 +1,28 @@
+Michael Weber
+
+Resumen Profesional
+Ingeniero versátil con 6 años trabajando en todo el stack tecnológico.
+
+Habilidades Técnicas
+• Nuxt.js
+• Java
+• MongoDB
+• Webpack
+
+Experiencia Profesional
+Digital Innovations (3 años)
+• Built scalable solutions using Nuxt.js and Webpack
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+ByteLabs (3 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Web application
+• Technologies: Nuxt.js, Java, MongoDB
+• Successfully delivered to production

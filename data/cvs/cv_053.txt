@@ -1,0 +1,28 @@
+Sophie Fischer
+
+Résumé Professionnel
+Ingénieur polyvalent avec 7 ans de travail sur toute la pile technologique.
+
+Compétences Techniques
+• React
+• Node.js
+• MongoDB
+• Jest
+
+Expérience Professionnelle
+Digital Innovations (4 ans)
+• Built scalable solutions using MongoDB and React
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+DataFlow (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Web application
+• Technologies: React, Node.js, Jest
+• Successfully delivered to production

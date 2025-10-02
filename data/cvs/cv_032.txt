@@ -1,0 +1,31 @@
+Alex Bernard
+
+Professional Summary
+Infrastructure specialist with 7 years automating deployment pipelines and managing cloud infrastructure. Passionate about reliability and efficiency.
+
+Technical Skills
+• GitLab CI
+• Ansible
+• Jenkins
+• DigitalOcean
+• AWS
+• Monitoring
+• CI/CD
+
+Professional Experience
+DataFlow (4 years)
+• Built scalable solutions using Jenkins and GitLab CI
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+CloudWorks (3 years)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Education
+Bachelor of Science in Computer Science
+
+Projects
+CI/CD pipeline
+• Technologies: GitLab CI, Ansible, AWS
+• Successfully delivered to production

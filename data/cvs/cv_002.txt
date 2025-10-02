@@ -1,0 +1,28 @@
+Sarah Müller
+
+Berufliche Zusammenfassung
+Vielseitiger Ingenieur mit 10 Jahren Arbeit am gesamten Technologie-Stack.
+
+Technische Fähigkeiten
+• Svelte
+• Java
+• Cassandra
+• Cypress
+
+Berufserfahrung
+PixelForge (7 Jahre)
+• Built scalable solutions using Cypress and Cassandra
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+AppVentures (3 Jahre)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Ausbildung
+Bachelor of Science in Informatik
+
+Projekte
+Web application
+• Technologies: Cypress, Cassandra, Java
+• Successfully delivered to production

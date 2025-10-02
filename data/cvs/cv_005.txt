@@ -1,0 +1,31 @@
+Elena Bernard
+
+Résumé Professionnel
+Professionnel analytique avec 7 ans d'extraction d'insights à partir de données complexes.
+
+Compétences Techniques
+• Julia
+• SQL
+• Pandas
+• Airflow
+• PyTorch
+• Big Data
+• ETL pipelines
+
+Expérience Professionnelle
+CodeFactory (4 ans)
+• Built scalable solutions using Pandas and Airflow
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+TechCorp (3 ans)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Formation
+Licence en Informatique
+
+Projets
+Analytics platform
+• Technologies: ETL pipelines, Airflow, Pandas
+• Successfully delivered to production

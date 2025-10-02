@@ -1,0 +1,31 @@
+Alex Williams
+
+Resumen Profesional
+Profesional analítico con 1 años extrayendo información de conjuntos de datos complejos.
+
+Habilidades Técnicas
+• Julia
+• Scala
+• Scikit-learn
+• PyTorch
+• TensorFlow
+• ETL pipelines
+• Data visualization
+
+Experiencia Profesional
+InnoSoft (1 años)
+• Built scalable solutions using ETL pipelines and PyTorch
+• Improved performance and reliability of critical systems
+• Collaborated with cross-functional teams
+
+AppVentures (1 años)
+• Developed and maintained production applications
+• Implemented best practices and code quality standards
+
+Educación
+Licenciatura en Ciencias de la Computación
+
+Proyectos
+Analytics platform
+• Technologies: TensorFlow, PyTorch, Julia
+• Successfully delivered to production
